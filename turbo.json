@@ -25,14 +25,29 @@
       ]
     },
     "lint": {
-      "dependsOn": ["^lint"]
+      "dependsOn": [
+        "^lint"
+      ],
+      "tags": [
+        "ci"
+      ]
     },
     "typecheck": {
       "dependsOn": ["^typecheck"],
-      "outputs": [".next/types/**"]
+      "outputs": [
+        ".next/types/**"
+      ],
+      "tags": [
+        "ci"
+      ]
     },
     "test": {
-      "dependsOn": ["^test"]
+      "dependsOn": [
+        "^test"
+      ],
+      "tags": [
+        "ci"
+      ]
     },
     "dev": {
       "cache": false,
