@@ -1559,3 +1559,16 @@ img {
 .inox-assistant__foot.is-confirming button:last-child { padding: 5px 9px; border-radius: 6px; background: var(--orange); color: #102f4b; }
 @media (max-width: 720px) { .network-sister-site__inner { align-items: flex-start; flex-direction: column; gap: 18px; } }
 @media (max-width: 420px) { .inox-assistant__hint { display: none; } }
+
+/* Les textes de lecture restent lisibles sur les pages du fil et des expertises. */
+main p:not(.network-kicker):not(.section-kicker):not(.eyebrow):not(.xp-hero-top p):not(.xp-footer p) {
+  font-size: clamp(18px, 1.5vw, 20px);
+  line-height: 1.75;
+}
+
+.xp-footer p { font-size: 16px; line-height: 1.6; }
+.network-kicker,
+.section-kicker,
+.eyebrow { font-size: 13px; }
+.xp-hero-top { font-size: 13px; }
+@media (max-width: 640px) { .network-hero__rail { display: none; } }

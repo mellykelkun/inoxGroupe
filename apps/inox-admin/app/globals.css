@@ -2036,7 +2036,7 @@ a {
 .setup-card > p {
   margin: 0 0 26px;
   color: var(--ink-soft);
-  font-size: 14px;
+  font-size: 17px;
   line-height: 1.7;
 }
 
@@ -2051,7 +2051,7 @@ a {
   display: grid;
   gap: 8px;
   color: #385977;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -2110,20 +2110,20 @@ a {
   border-radius: 9px;
   color: #8f2e21;
   background: #fff4f2;
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.5;
 }
 
 .auth-help {
   margin: 0;
   color: var(--ink-soft);
-  font-size: 12px;
-  line-height: 1.6;
+  font-size: 16px;
+  line-height: 1.7;
 }
 
 .field-help {
   color: var(--ink-soft);
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 500;
   line-height: 1.5;
 }

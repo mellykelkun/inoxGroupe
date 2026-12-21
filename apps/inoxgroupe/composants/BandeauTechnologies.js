@@ -41,7 +41,7 @@ function GroupeTechnologies({ copie = false }) {
 
 export default function BandeauTechnologies() {
   return (
-    <section className="bandeauTechnologies" id="technologies" aria-labelledby="technologies-mobilisables">
+    <div className="bandeauTechnologies" id="technologies" aria-labelledby="technologies-mobilisables">
       <div className="conteneur bandeauTechnologies__entete">
         <span id="technologies-mobilisables">Technologies mobilisables</span>
         <small>Cloud · DevOps · Réseaux · Cybersécurité · Digitalisation</small>
@@ -52,6 +52,6 @@ export default function BandeauTechnologies() {
           <GroupeTechnologies copie />
         </div>
       </div>
-    </section>
+    </div>
   );
 }

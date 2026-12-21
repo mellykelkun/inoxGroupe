@@ -120,14 +120,14 @@ export default function Home() {
           <div className="hero__trame" aria-hidden="true" />
           <div className="conteneur hero__contenu">
             <Revelation classe="hero__texte">
-              <span className="eyebrow eyebrow--clair">Infrastructure · Cybersécurité · Solutions métiers</span>
+              <span className="eyebrow eyebrow--clair">Infrastructure · Cybersécurité · Logiciels métiers</span>
               <h1 className="hero__marque"><span>INOX</span><small>TECHNOLOGIES</small></h1>
               <p className="hero__promesse titreAnime titreAnime--hero">Une informatique fiable, sécurisée et prête à <em>faire avancer votre activité.</em></p>
               <p className="hero__description">
                 INOX Technologies conçoit, déploie et maintient les infrastructures, les réseaux et les solutions numériques dont vos équipes ont besoin pour travailler efficacement et sans interruption.
               </p>
               <div className="hero__actions">
-                <a className="bouton bouton--accent" href="#solutions">Découvrir nos solutions <span aria-hidden="true">↗</span></a>
+                <a className="bouton bouton--accent" href="#services">Découvrir nos services <span aria-hidden="true">↗</span></a>
                 <a className="bouton bouton--sombre" href="#forum">Explorer l’arbre INOX <span aria-hidden="true">↓</span></a>
                 <a className="lienClair" href="#contact">Échanger avec un expert <span aria-hidden="true">→</span></a>
                 <LienCinematique className="lienClair" href="/forum">Rejoindre le Forum <span aria-hidden="true">→</span></LienCinematique>
@@ -135,7 +135,7 @@ export default function Home() {
             </Revelation>
             <Revelation classe="hero__univers"><UniversNumerique /></Revelation>
           </div>
-          <div className="hero__bas conteneur"><span>Des solutions conçues autour de vos priorités</span><span className="hero__fleche" aria-hidden="true">↓</span></div>
+          <div className="hero__bas conteneur"><span>Des services adaptés à vos priorités</span><span className="hero__fleche" aria-hidden="true">↓</span></div>
         </section>
 
         <section className="section section--intro" id="apropos">
@@ -208,12 +208,14 @@ export default function Home() {
           </div>
         </div>
 
-        <section className="section section--solutions" id="solutions">
+        <section className="section section--solutions" id="services">
+          <span id="solutions" className="services__ancienneAncre" aria-hidden="true" />
           <div className="conteneur">
             <Revelation classe="sectionEntete">
-              <div><span className="eyebrow">Quatre expertises, un même objectif</span><h2 className="titreAnime titreAnime--solutions">Une informatique qui protège,<br /><em>connecte et accélère.</em></h2></div>
+              <div><span className="eyebrow">Nos domaines et notre accompagnement</span><h2 className="titreAnime titreAnime--solutions">Des services qui protègent,<br /><em>connectent et accompagnent.</em></h2></div>
               <p>Nous traitons l’infrastructure, la sécurité, les logiciels et l’accompagnement ensemble afin d’éviter les outils isolés, les responsabilités dispersées et les problèmes qui se répètent.</p>
             </Revelation>
+            <h3 className="services__sousTitre">Nos domaines d’intervention</h3>
             <div className="expertises">
               {expertises.map((expertise) => (
                 <Revelation classe={`expertise expertise--${expertise.couleur}`} key={expertise.numero}>
@@ -234,37 +236,30 @@ export default function Home() {
                       {expertise.interventions.map((intervention) => <li key={intervention}>{intervention}</li>)}
                     </ul>
                   </div>
-                  <span className="expertise__fleche" aria-hidden="true">↗</span>
                 </Revelation>
               ))}
             </div>
+            <div className="services services--integres">
+              <Revelation classe="services__titre">
+                <span className="eyebrow">De l’analyse au suivi</span>
+                <h3>Un accompagnement de l’audit au support</h3>
+                <p>Nous préparons l’adoption, suivons la mise en service et restons disponibles lorsque vos besoins évoluent.</p>
+              </Revelation>
+              <Revelation classe="services__liste">
+                {services.map((service, index) => (
+                  <div className="service" key={service.titre}>
+                    <span>0{index + 1}</span>
+                    <div className="service__contenu"><strong>{service.titre}</strong><p>{service.texte}</p></div>
+                  </div>
+                ))}
+              </Revelation>
+              <Revelation classe="services__note">
+                <span className="services__ligne" aria-hidden="true" />
+                <p>Votre besoin guide la solution. La technologie vient ensuite.</p>
+              </Revelation>
+            </div>
           </div>
         </section>
-
-        <section className="section ecosystemeApercu">
-          <div className="ecosystemeApercu__trame" aria-hidden="true" />
-          <div className="conteneur ecosystemeApercu__contenu">
-            <Revelation classe="ecosystemeApercu__texte">
-              <span className="eyebrow">Les bonnes technologies, sans choix inutile</span>
-              <h2>Des solutions compatibles.<br /><em>Un résultat cohérent.</em></h2>
-              <p>Cloud, réseaux, cybersécurité, automatisation et support sont sélectionnés selon vos usages, votre environnement et vos priorités — jamais pour imposer une marque.</p>
-              <div className="ecosystemeApercu__actions">
-                <LienCinematique className="bouton bouton--accent" href="/ecosysteme">Explorer l’écosystème <span aria-hidden="true">↗</span></LienCinematique>
-                <LienCinematique className="ecosystemeApercu__immersion" href="/immersion-core">Vivre Immersion Core <span aria-hidden="true">→</span></LienCinematique>
-              </div>
-            </Revelation>
-            <Revelation classe="ecosystemeApercu__orbite">
-              <div className="ecosystemeApercu__centre"><strong>INOX</strong><span>ÉCOSYSTÈME</span></div>
-              <span className="ecosystemeApercu__satellite ecosystemeApercu__satellite--cloud">Cloud</span>
-              <span className="ecosystemeApercu__satellite ecosystemeApercu__satellite--devops">DevOps</span>
-              <span className="ecosystemeApercu__satellite ecosystemeApercu__satellite--reseau">Réseaux</span>
-              <span className="ecosystemeApercu__satellite ecosystemeApercu__satellite--cyber">Cyber</span>
-              <span className="ecosystemeApercu__satellite ecosystemeApercu__satellite--digital">Digital</span>
-            </Revelation>
-          </div>
-        </section>
-
-        <BandeauTechnologies />
 
         <ForumAccueil />
 
@@ -272,12 +267,12 @@ export default function Home() {
           <div className="conteneur">
             <Revelation classe="partenairesApercu__entete">
               <div>
-                <span className="eyebrow">La force d’un réseau maîtrisé</span>
-                <h2>Plus d’expertise.<br /><em>Moins de risques pour votre projet.</em></h2>
+                <span className="eyebrow">Partenaires</span>
+                <h2>Des partenaires et des technologies<br /><em>adaptés à vos projets.</em></h2>
               </div>
               <div>
-                <p>Nous réunissons des compétences complémentaires et des technologies reconnues pour sécuriser vos choix, accélérer l’intégration et assurer la continuité.</p>
-                <LienCinematique className="partenairesApercu__lien" href="/partenaires" variante="partenaires">Découvrir nos partenaires <span aria-hidden="true">→</span></LienCinematique>
+                <p>Nous coordonnons les compétences et sélectionnons les technologies selon vos usages, votre environnement et les exigences de votre projet.</p>
+                <LienCinematique className="partenairesApercu__lien" href="/partenaires" variante="partenaires">Voir nos partenaires et technologies <span aria-hidden="true">→</span></LienCinematique>
               </div>
             </Revelation>
             <Revelation classe="partenairesApercu__schema">
@@ -287,29 +282,7 @@ export default function Home() {
               <div className="partenairesApercu__trait partenairesApercu__trait--droite" aria-hidden="true"><i /><i /></div>
               <div className="partenairesApercu__noeud partenairesApercu__noeud--technologies"><strong>18</strong><span>Partenaires<br />technologiques</span></div>
             </Revelation>
-          </div>
-        </section>
-
-        <section className="section section--services" id="services">
-          <div className="conteneur services">
-            <Revelation classe="services__titre">
-              <span className="eyebrow">Un accompagnement de bout en bout</span>
-              <h2 className="titreAnime titreAnime--services">Du problème identifié<br />au <em>résultat durable.</em></h2>
-              <p>Nous ne nous arrêtons pas à la livraison : nous préparons l’adoption, suivons la mise en service et restons disponibles lorsque vos besoins évoluent.</p>
-            </Revelation>
-            <Revelation classe="services__liste">
-              {services.map((service, index) => (
-                <div className="service" key={service.titre}>
-                  <span>0{index + 1}</span>
-                  <div className="service__contenu"><strong>{service.titre}</strong><p>{service.texte}</p></div>
-                  <span className="service__fleche" aria-hidden="true">↗</span>
-                </div>
-              ))}
-            </Revelation>
-            <Revelation classe="services__note">
-              <span className="services__ligne" aria-hidden="true" />
-              <p>Votre besoin guide la solution. La technologie vient ensuite.</p>
-            </Revelation>
+            <BandeauTechnologies />
           </div>
         </section>
 

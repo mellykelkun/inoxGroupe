@@ -685,7 +685,7 @@ h2 { margin: 20px 0; font-size: clamp(39px, 5vw, 67px); line-height: 1.02; lette
 .contactFlottant__entete > strong { display: block; max-width: 390px; font-size: 25px; line-height: 1.08; letter-spacing: -.035em; }
 .contactFlottant__entete > p { max-width: 410px; margin: 11px 0 0; color: #c2dceb; font-size: 13px; line-height: 1.58; }
 .contactFlottant__actions { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 0 24px 20px; }
-.contactFlottant__actions a { display: inline-flex; min-height: 45px; padding: 0 14px; align-items: center; justify-content: space-between; border: 1px solid rgba(0, 0, 0, 0.93); color: #edf8ff; font-size: 11px; font-weight: 800; }
+.contactFlottant__actions a { display: inline-flex; min-height: 45px; padding: 0 14px; align-items: center; justify-content: space-between; border: 0; background: #0b4d80; color: #edf8ff; font-size: 11px; font-weight: 800; }
 .contactFlottant__actions a:first-child { border-color: transparent; background: var(--accent); box-shadow: 0 11px 26px rgba(246,148,29,.25); }
 .contactFlottant__coordonnees { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; padding: 19px 24px; border-top: 1px solid rgba(136,192,230,.18); background: rgba(0,15,29,.22); }
 .contactFlottant__coordonnees div { display: grid; gap: 4px; }
@@ -698,10 +698,10 @@ h2 { margin: 20px 0; font-size: clamp(39px, 5vw, 67px); line-height: 1.02; lette
 .contactFlottant__carte > div:first-child strong { font-size: 12px; }
 .contactFlottant__carteActions { display: flex; gap: 12px; align-items: center; }
 .contactFlottant__carte a { padding-bottom: 3px; border-bottom: 1px solid currentColor; color: #d9efff; font-size: 9px; font-weight: 700; white-space: nowrap; }
-.contactFlottant__aideContact { grid-column: 1 / -1; display: grid; gap: 5px; margin: 0; padding: 11px 13px; border-left: 2px solid #000000; background: rgba(255,255,255,.06); color: #bfd8e8; font-size: 10px; line-height: 1.5; }
+.contactFlottant__aideContact { grid-column: 1 / -1; margin: 0; padding: 11px 13px; background: rgba(255,255,255,.06); color: #bfd8e8; font-size: 10px; line-height: 1.5; }
 .contactFlottant__aideContact b { color: #fff; font: 600 8px 'DM Mono', monospace; letter-spacing: .08em; text-transform: uppercase; }
 .contactFlottant__aideContact a { justify-self: start; margin-top: 3px; color: var(--accent); white-space: normal; }
-.contactFlottant__aideContact--active { border-left-color: var(--accent); background: rgba(246,148,29,.09); }
+.contactFlottant__aideContact--active { background: rgba(246,148,29,.09); }
 @keyframes contactFlottantEntree { from { opacity: 0; transform: translateY(28px) scale(.97); } }
 
 body.menuNavigationOuvert .contactFlottant,
@@ -1029,7 +1029,7 @@ body {
   min-height: 40px;
   padding: 0 11px;
   align-items: center;
-  border: 1px solid rgba(0, 0, 0, 0.949);
+  border: 0;
   border-radius: 7px;
   background: rgba(255, 255, 255, .07);
   color: #e8f6ff;
@@ -1038,7 +1038,7 @@ body {
   transition: border-color .2s ease, background .2s ease, color .2s ease, transform .2s ease;
 }
 
-.contactFlottant__carteActions a:first-child { border-color: rgba(0, 0, 0, 0.855); background: rgba(246, 148, 29, .13); }
+.contactFlottant__carteActions a:first-child { background: var(--accent); }
 .contactFlottant__carteActions a:hover,
 .contactFlottant__aideContact a:hover { border-color: var(--accent); background: rgba(246, 148, 29, .18); color: #fff; transform: translateY(-2px); }
 
@@ -1119,8 +1119,7 @@ body {
 .intro__reperes div + div,
 .ecosystemeHero__reperes div + div,
 .ecosystemeDomaine__services,
-.installationInox__instructions,
-.contactFlottant__aideContact {
+.installationInox__instructions {
   border-left-color: #000;
 }
 
@@ -1344,3 +1343,122 @@ body:has(.inox-assistant.is-open) .installationInox { display: none; }
 .inox-assistant__foot.is-confirming button:last-child { padding: 5px 9px; border-radius: 6px; background: var(--accent); color: #102f4b; }
 @media (max-width: 720px) { .passerelleExpertises__contenu { align-items: flex-start; flex-direction: column; gap: 18px; } }
 @media (max-width: 420px) { .inox-assistant__hint { display: none; } }
+
+/* Une seule section pour les domaines d’intervention et l’accompagnement. */
+.section--solutions { position: relative; scroll-margin-top: 86px; }
+.services__ancienneAncre { position: absolute; top: 0; left: 0; }
+.services__sousTitre { margin: 0 0 22px; color: var(--bleu); font-size: clamp(22px, 2.2vw, 30px); }
+.section--solutions .expertise { grid-template-columns: 50px minmax(0, 1fr); }
+.section--solutions .expertise:hover { transform: none; }
+.section--solutions .expertise:hover .expertise__visuel img { transform: none; filter: none; }
+.services--integres { margin-top: clamp(64px, 8vw, 110px); padding: clamp(28px, 5vw, 64px); column-gap: clamp(32px, 5vw, 80px); border: 1px solid #bdd9ee; border-radius: 24px; background: #eaf4fc; }
+.services--integres .services__titre h3 { margin: 16px 0 24px; font-size: clamp(30px, 3.1vw, 44px); line-height: 1.16; }
+.services--integres .service { grid-template-columns: 55px minmax(0, 1fr); }
+.services--integres .service:hover { padding-left: 0; padding-right: 0; color: inherit; }
+@media (max-width: 850px) {
+  .services--integres { row-gap: 42px; }
+  .services--integres .services__note { margin-top: -12px; }
+}
+@media (max-width: 520px) {
+  .section--solutions .expertise { grid-template-columns: 36px minmax(0, 1fr); }
+  .services--integres { border-radius: 16px; }
+  .services--integres .service { grid-template-columns: 38px minmax(0, 1fr); }
+}
+
+/* Les technologies font partie du même aperçu que les partenaires. */
+.partenairesApercu .bandeauTechnologies { margin-top: 32px; border: 1px solid #c6dced; border-radius: 18px; background: #fff; }
+.partenairesApercu .bandeauTechnologies .conteneur { width: calc(100% - 48px); }
+.partenairesApercu .bandeauTechnologies__fenetre { margin-inline: 24px; }
+@media (max-width: 520px) {
+  .partenairesApercu .bandeauTechnologies .conteneur { width: calc(100% - 32px); }
+  .partenairesApercu .bandeauTechnologies__fenetre { margin-inline: 16px; }
+}
+
+/* Lecture des contenus : taille commune aux paragraphes des pages publiques. */
+main p:not(.hero__promesse):not(.equipe__legende):not(.arbreForum__appelInitial):not(.forumApercu__categorie):not(.forumFormulaire__etat):not(.formulaireContact__etat):not(.forumFormulaire__confidentialite):not(.forumApercu__reponses p) {
+  font-size: clamp(18px, 1.5vw, 20px);
+  line-height: 1.75;
+}
+
+main .forumApercu__reponses p,
+main .forumFormulaire__confidentialite,
+main .forumFormulaire__etat,
+main .formulaireContact__etat {
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.piedDePage__intro { font-size: 17px; line-height: 1.7; }
+.equipe__legende { font-size: 14px; }
+main .arbreForum__appelInitial { font-size: 15px; }
+main .forumApercu__categorie { font-size: 12px !important; }
+
+/* Rappel de contact compact, avec les actions et les titres sur toute la largeur. */
+.contactFlottant { isolation: isolate; }
+.contactFlottant::after {
+  content: 'INOX';
+  position: absolute;
+  z-index: 0;
+  top: 44px;
+  right: -16px;
+  color: rgba(255, 255, 255, .085);
+  font-size: 124px;
+  font-weight: 800;
+  letter-spacing: -.1em;
+  line-height: 1;
+  pointer-events: none;
+  transform: rotate(-9deg);
+}
+.contactFlottant__entete,
+.contactFlottant__actions,
+.contactFlottant__coordonnees,
+.contactFlottant__carte { z-index: 1; }
+.contactFlottant__entete { padding: 18px 22px 12px; }
+.contactFlottant__entete > span { margin-bottom: 8px; padding-right: 38px; }
+.contactFlottant__entete > strong { max-width: none; font-size: 24px; line-height: 1.12; }
+.contactFlottant__entete > p { max-width: none; margin-top: 8px; font-size: 15px; line-height: 1.5; }
+.contactFlottant__actions { gap: 10px; padding: 0 22px 14px; }
+.contactFlottant__actions a { min-height: 42px; border: 0; background: #0b4d80; color: #fff; }
+.contactFlottant__actions a:first-child { background: var(--accent); color: var(--encre); }
+.contactFlottant__actions a:hover { border: 0; background: #0d609d; }
+.contactFlottant__actions a:first-child:hover { background: var(--accent-survol); }
+.contactFlottant__coordonnees { gap: 8px 18px; padding: 12px 22px; }
+.contactFlottant__coordonnees div { gap: 2px; min-width: 0; }
+.contactFlottant__coordonnees div > span { margin-bottom: 3px; font-size: 10px; }
+.contactFlottant__coordonnees a { overflow-wrap: anywhere; font-size: 13px; line-height: 1.4; }
+.contactFlottant__coordonnees address { margin-top: 3px; font-size: 12px; line-height: 1.4; }
+.contactFlottant__carte { grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 13px 22px 16px; }
+.contactFlottant__carte > div:first-child { display: block; }
+.contactFlottant__carte > div:first-child span { display: block; margin-bottom: 3px; font-size: 10px; }
+.contactFlottant__carte > div:first-child strong { display: block; width: 100%; font-size: 17px; line-height: 1.25; }
+.contactFlottant__carteActions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+.contactFlottant__carteActions a,
+.contactFlottant__aideContact a { justify-content: center; min-height: 40px; padding: 8px 10px; border: 0; background: #0b4d80; color: #fff; font-size: 13px; line-height: 1.3; text-align: center; white-space: normal; }
+.contactFlottant__carteActions a:first-child { background: var(--accent); color: var(--encre); }
+.contactFlottant__carteActions a:hover,
+.contactFlottant__aideContact a:hover { border: 0; background: #0d609d; color: #fff; }
+.contactFlottant__carteActions a:first-child:hover { background: var(--accent-survol); color: var(--encre); }
+.contactFlottant__aideContact { display: block; padding: 0; background: transparent; }
+.contactFlottant__aideContact summary { display: flex; min-height: 36px; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 11px; border: 1px solid rgba(171, 221, 252, .5); border-radius: 7px; background: rgba(5, 46, 78, .42); color: #fff; font-size: 13px; font-weight: 700; cursor: pointer; list-style: none; }
+.contactFlottant__aideContact summary::-webkit-details-marker { display: none; }
+.contactFlottant__aideContact summary::after { content: '+'; font-size: 19px; line-height: 1; }
+.contactFlottant__aideContact[open] summary::after { content: '−'; }
+.contactFlottant__aideContact summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.contactFlottant__aideContact > span { display: block; padding: 10px 2px 0; font-size: 13px; line-height: 1.5; }
+.contactFlottant__aideContact a { margin-top: 8px; }
+@media (max-width: 600px) {
+  .contactFlottant__entete { padding: 16px 18px 10px; }
+  .contactFlottant__entete > strong { font-size: 22px; }
+  .contactFlottant__entete > p { font-size: 15px; }
+  .contactFlottant__actions { padding: 0 18px 12px; }
+  .contactFlottant__coordonnees { padding: 11px 18px; }
+  .contactFlottant__carte { padding: 12px 18px 14px; }
+  body:has(.contactFlottant) .inox-assistant:not(.is-open) { display: none; }
+}
+@media (max-width: 390px) {
+  .contactFlottant__coordonnees { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contactFlottant__coordonnees address { grid-column: 1 / -1; }
+}
+@media (max-width: 350px) {
+  .contactFlottant__carteActions { grid-template-columns: 1fr; }
+}

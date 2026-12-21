@@ -41,10 +41,10 @@ export default function manifest() {
     ],
     shortcuts: [
       {
-        name: "Découvrir nos expertises",
-        short_name: "Expertises",
-        description: "Accéder directement aux expertises INOX.",
-        url: "/#solutions",
+        name: "Découvrir nos services",
+        short_name: "Services",
+        description: "Accéder directement aux services INOX.",
+        url: "/#services",
         icons: [{ src: "/icons/inox-app-192.png", sizes: "192x192" }],
       },
       {

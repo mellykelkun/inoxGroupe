@@ -203,7 +203,7 @@ export default function Partenaires() {
               <p>Présentez-nous votre difficulté, vos contraintes et le résultat attendu. Nous construirons une réponse coordonnée, réaliste et adaptée à votre organisation.</p>
               <div className="partenairesFinal__actions">
                 <LienCinematique className="bouton bouton--accent" href="/#contact" direction="retour">Présenter votre projet <span aria-hidden="true">↗</span></LienCinematique>
-                <LienCinematique className="lienRetour" href="/ecosysteme">Explorer les technologies <span aria-hidden="true">→</span></LienCinematique>
+                <LienCinematique className="lienRetour" href="/ecosysteme">Voir les domaines technologiques en détail <span aria-hidden="true">→</span></LienCinematique>
               </div>
             </Revelation>
           </div>

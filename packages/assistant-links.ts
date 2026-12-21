@@ -1,11 +1,10 @@
 export const PUBLIC_PAGES = [
   { label: "Accueil INOX", url: "https://inox-groupe.vercel.app/" },
-  { label: "Solutions INOX", url: "https://inox-groupe.vercel.app/#solutions" },
+  { label: "Services INOX", url: "https://inox-groupe.vercel.app/#services" },
   { label: "Contact INOX", url: "https://inox-groupe.vercel.app/#contact" },
   { label: "Forum INOX", url: "https://inox-groupe.vercel.app/forum" },
-  { label: "Écosystème INOX", url: "https://inox-groupe.vercel.app/ecosysteme" },
+  { label: "Domaines technologiques INOX", url: "https://inox-groupe.vercel.app/ecosysteme" },
   { label: "Partenaires INOX", url: "https://inox-groupe.vercel.app/partenaires" },
-  { label: "Immersion Core", url: "https://inox-groupe.vercel.app/immersion-core" },
   { label: "Accueil Expertises", url: "https://inox-expertises.vercel.app/" },
   { label: "Datacenter, Cloud & Productivité", url: "https://inox-expertises.vercel.app/expertises/datacenter-cloud" },
   { label: "Réseaux & Sécurité", url: "https://inox-expertises.vercel.app/expertises/reseaux-securite" },

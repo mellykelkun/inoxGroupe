@@ -226,7 +226,6 @@ export default function Ecosysteme() {
               <p>Expliquez-nous ce qui freine votre activité. Nous identifierons les priorités, les solutions utiles et le niveau d’accompagnement nécessaire pour obtenir un résultat durable.</p>
               <div className="ecosystemeFinal__actions">
                 <LienCinematique className="bouton bouton--accent" href="/#contact" direction="retour">Présenter votre projet <span aria-hidden="true">↗</span></LienCinematique>
-                <LienCinematique className="lienRetour" href="/immersion-core">Vivre Immersion Core <span aria-hidden="true">→</span></LienCinematique>
                 <LienCinematique className="lienRetour" href="/" direction="retour">Retour à l’accueil <span aria-hidden="true">←</span></LienCinematique>
               </div>
             </Revelation>

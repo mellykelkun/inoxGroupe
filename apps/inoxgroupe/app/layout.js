@@ -15,7 +15,7 @@ const perfograma = localFont({
 export const metadata = {
   metadataBase: new URL("https://inox-groupe.vercel.app"),
   applicationName: "INOX Technologies",
-  title: "INOX Technologies | Solutions informatiques & cybersécurité",
+  title: "INOX Technologies | Services informatiques & cybersécurité",
   description:
     "INOX Technologies sécurise, connecte et modernise l’informatique des entreprises pour améliorer la continuité, la productivité et la performance.",
   manifest: "/manifest.webmanifest",

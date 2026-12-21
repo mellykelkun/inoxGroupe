@@ -84,25 +84,21 @@ export default function ContactFlottant() {
   const aideContact = {
     generique: {
       action: "Ouvrir la fiche contact",
-      confirmation: "Fiche téléchargée — ouvrez-la",
       instruction: "Touchez le fichier téléchargé, choisissez Contacts ou Téléphone, puis confirmez l’enregistrement.",
       repli: "Vous ne voyez pas le fichier ? Télécharger à nouveau",
     },
     android: {
       action: "Ajouter avec Contacts",
-      confirmation: "Fiche téléchargée — ouvrez-la",
       instruction: "Touchez Ouvrir ou la notification de téléchargement, choisissez Contacts ou Téléphone, puis touchez Enregistrer.",
       repli: "Pas de notification ? Télécharger à nouveau",
     },
     apple: {
       action: "Créer le contact INOX",
-      confirmation: "Fiche ouverte — dernière étape",
       instruction: "La fiche s’ouvrira sur l’iPhone ou l’iPad. Touchez Créer un nouveau contact, puis Enregistrer.",
       repli: "La fiche ne s’est pas ouverte ? Télécharger à nouveau",
     },
     ordinateur: {
       action: "Importer la fiche contact",
-      confirmation: "Fiche téléchargée — ouvrez-la",
       instruction: "Ouvrez le fichier téléchargé avec Contacts, Outlook ou Carnet d’adresses, puis confirmez l’importation.",
       repli: "Vous ne trouvez pas le fichier ? Télécharger à nouveau",
     },
@@ -155,11 +151,11 @@ export default function ContactFlottant() {
           </a>
           <a href="/cartes/carte-commerciale-inox-technologies.png" download>Télécharger la carte</a>
         </div>
-        <p className={`contactFlottant__aideContact ${ajoutContactLance ? "contactFlottant__aideContact--active" : ""}`} aria-live="polite">
-          <b>{ajoutContactLance ? aideContact.confirmation : "Comment procéder"}</b>
-          {aideContact.instruction}
+        <details className={`contactFlottant__aideContact ${ajoutContactLance ? "contactFlottant__aideContact--active" : ""}`} open={ajoutContactLance}>
+          <summary>{ajoutContactLance ? "Finaliser l’ajout du contact" : "Comment enregistrer le contact ?"}</summary>
+          <span>{aideContact.instruction}</span>
           {ajoutContactLance && <a href="/cartes/contact-inox-technologies.vcf" download>{aideContact.repli}</a>}
-        </p>
+        </details>
       </div>
     </aside>
   );

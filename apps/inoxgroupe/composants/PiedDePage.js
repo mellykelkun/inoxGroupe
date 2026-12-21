@@ -13,10 +13,8 @@ export default function PiedDePage() {
           </LienCinematique>
           <p className="piedDePage__intro">Des solutions informatiques fiables, sécurisées et adaptées à votre activité — de la conception au support.</p>
           <div className="piedDePage__experiences">
-            <LienCinematique className="piedDePage__ecosysteme" href="/partenaires" variante="partenaires">Découvrir nos partenaires <span aria-hidden="true">↗</span></LienCinematique>
-            <LienCinematique className="piedDePage__ecosysteme" href="/ecosysteme">Explorer notre écosystème <span aria-hidden="true">↗</span></LienCinematique>
+            <LienCinematique className="piedDePage__ecosysteme" href="/partenaires" variante="partenaires">Voir nos partenaires et technologies <span aria-hidden="true">↗</span></LienCinematique>
             <LienCinematique className="piedDePage__ecosysteme" href="/forum">Rejoindre le Forum INOX <span aria-hidden="true">↗</span></LienCinematique>
-            <LienCinematique className="piedDePage__ecosysteme" href="/immersion-core">Vivre Immersion Core <span aria-hidden="true">→</span></LienCinematique>
           </div>
         </div>
         <div className="piedDePage__contact">

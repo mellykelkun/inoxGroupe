@@ -20,7 +20,7 @@ Le site est ensuite disponible sur [http://localhost:3000](http://localhost:3000
 - `app/` : routes, métadonnées, manifeste, styles et police locale.
 - `app/ecosysteme/` : présentation des expertises et technologies.
 - `app/partenaires/` : références clients et partenaires technologiques.
-- `app/immersion-core/` : expérience interactive Immersion Core.
+- `app/immersion-core/` : expérience interactive Immersion Core, temporairement indisponible.
 - `app/forum/` : forum public relié à Supabase, avec discussions et réponses.
 - `supabase/` : migrations, politiques RLS et configuration locale de la base.
 - `composants/` : composants partagés et comportements côté client.

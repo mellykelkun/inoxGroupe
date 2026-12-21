@@ -8,9 +8,8 @@ import LienCinematique from "./LienCinematique";
 import LogoInox from "./LogoInox";
 
 const liensNavigation = [
-  { href: "/#solutions", libelle: "Solutions" },
   { href: "/#services", libelle: "Services" },
-  { href: "/#apropos", libelle: "À propos" },
+  { href: "/forum", libelle: "Forum", page: true },
   { href: "/#equipe", libelle: "Équipe" },
   { href: "/#forum", libelle: "Arbre" },
   { href: "/#contact", libelle: "Contact" },
@@ -103,18 +102,19 @@ export default function Entete() {
           ) : (
             <a className="navigation__lien navigation__lien--actif" href="#accueil" onClick={fermerMenu}>Accueil</a>
           )}
-          {liensNavigation.map((lien) => pageInterieure ? (
+          {liensNavigation.map((lien) => lien.page ? (
+            <LienCinematique className={`navigation__lien ${chemin === lien.href ? "navigation__lien--actif" : ""}`} href={lien.href} key={lien.href} aria-current={chemin === lien.href ? "page" : undefined} onClick={fermerMenu}>{lien.libelle}</LienCinematique>
+          ) : pageInterieure ? (
             <Link className="navigation__lien" href={lien.href} key={lien.href} onClick={fermerMenu}>{lien.libelle}</Link>
           ) : (
             <a className="navigation__lien" href={lien.href.slice(1)} key={lien.href} onClick={(event) => atteindreSectionAccueil(event, lien.href)}>{lien.libelle}</a>
           ))}
           <LienCinematique className={`navigation__lien ${chemin === "/partenaires" ? "navigation__lien--actif" : ""}`} href="/partenaires" variante="partenaires" aria-current={chemin === "/partenaires" ? "page" : undefined} onClick={fermerMenu}>Partenaires</LienCinematique>
-          <LienCinematique className={`navigation__lien navigation__lien--ecosysteme ${chemin === "/ecosysteme" ? "navigation__lien--actif" : ""}`} href="/ecosysteme" aria-current={chemin === "/ecosysteme" ? "page" : undefined} onClick={fermerMenu}>Technologies</LienCinematique>
-          <LienCinematique className={`navigation__lien ${chemin === "/forum" ? "navigation__lien--actif" : ""}`} href="/forum" aria-current={chemin === "/forum" ? "page" : undefined} onClick={fermerMenu}>Forum</LienCinematique>
-          <LienCinematique className={`boutonImmersion ${chemin === "/immersion-core" ? "boutonImmersion--actif" : ""}`} href="/immersion-core" aria-current={chemin === "/immersion-core" ? "page" : undefined} onClick={fermerMenu}>
-            Immersion Core
-            <span className="boutonImmersion__fleche" aria-hidden="true">→</span>
-          </LienCinematique>
+          {pageInterieure ? (
+            <Link className="navigation__lien" href="/#apropos" onClick={fermerMenu}>À propos</Link>
+          ) : (
+            <a className="navigation__lien" href="#apropos" onClick={(event) => atteindreSectionAccueil(event, "/#apropos")}>À propos</a>
+          )}
           <button className="navigationInstallation" type="button" onClick={demanderInstallation}>
             <Image src="/icons/inox-app-192.png" width={46} height={46} alt="" />
             <span>
